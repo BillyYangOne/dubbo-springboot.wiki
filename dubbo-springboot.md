@@ -11,7 +11,7 @@
 	
 ## 三、springboot 集成 dubbo
 ### 1、项目目录结构
-
+![目录结构](https://github.com/BillyYangOne/dubbo-springboot/blob/master/dubbo-interface/src/main/resources/image/structure.png)
 ### 2、代码编写
 * 2.1、 父项目编写
 * 2.2、 接口项目编写
