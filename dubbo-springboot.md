@@ -174,11 +174,11 @@ public class HelloController {
     }
 }
 
-```java
+```
 
-3. 编写 `application.properties`
+3. 编写 `application.properties`.
 
-```properties
+ ```properties
 spring.application.name=dubbo-consumer
 server.port=8660
 
@@ -189,12 +189,12 @@ dubbo.application.name=dubbo-consumer
 # 注册地址
 dubbo.registry.address=zookeeper://xxxx:2181
 
-
 # 生产者提供的协议ID
 dubbo.protocol.id = dubbo
 # 生产者提供的协议名称
 dubbo.protocol.name = dubbo
 # 生产者提供的协议端口号
 dubbo.protocol.port = 20880
-```
+ ```
 ### 3、测试结果
+![test result](https://github.com/BillyYangOne/dubbo-springboot/blob/master/dubbo-interface/src/main/resources/image/test_result.png)
